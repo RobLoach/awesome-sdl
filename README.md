@@ -28,7 +28,7 @@
 | [SDL_ttf](https://github.com/libsdl-org/SDL_ttf) | TrueType font rendering wrapper built on FreeType2 | [```ZLIB```][ZLIB] |
 | [SDL_net](https://github.com/libsdl-org/SDL_net) | Cross-platform network socket abstraction for TCP and UDP | [```ZLIB```][ZLIB] |
 | [SDL_gfx](https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/) | Primitive drawing routines (polygons, arcs, anti-aliased lines) and framerate lockers | [```ZLIB```][ZLIB] |
-|[SDL_rtf](https://github.com/libsdl-org/SDL_rtf/) | Rich Text Format (RTF) rendering engine for SDL | [```ZLIB```][ZLIB] |
+| [SDL_rtf](https://github.com/libsdl-org/SDL_rtf/) | Rich Text Format (RTF) rendering engine for SDL | [```ZLIB```][ZLIB] |
 | [SDL_sound](https://github.com/icculus/SDL_sound) | Abstracted audio decoding library for multi-format sound decoding | [```MIT```][MIT] |
 | [SDL_shadercross](https://github.com/libsdl-org/SDL_shadercross) | Official SDL3 tool for translating SPIR-V shaders into HLSL, MSL, and GLSL | [```ZLIB```][ZLIB] |
 | [sdl2-compat](https://github.com/libsdl-org/sdl2-compat) | Modern header/binary compatibility layer that lets SDL2 apps run atop SDL3 | [```ZLIB```][ZLIB] |
