@@ -24,6 +24,7 @@
 | ---- | ----------- | ------- |
 | [SDL_image](https://github.com/libsdl-org/SDL_image) | Official library to load popular image formats (PNG, JPG, WebP, TIFF, GIF) | [```ZLIB```][ZLIB] |
 | [SDL_mixer](https://github.com/libsdl-org/SDL_mixer) | Multi-channel audio mixer supporting WAV, MP3, OGG, FLAC, and MIDI | [```ZLIB```][ZLIB] |
+| [SDL Mixer X](https://github.com/WohlSoft/SDL-Mixer-X) | Extended fork of SDL_mixer with support for many more music formats, including tracker modules and MIDI variants | [```ZLIB```][ZLIB] |
 | [SDL_ttf](https://github.com/libsdl-org/SDL_ttf) | TrueType font rendering wrapper built on FreeType2 | [```ZLIB```][ZLIB] |
 | [SDL_net](https://github.com/libsdl-org/SDL_net) | Cross-platform network socket abstraction for TCP and UDP | [```ZLIB```][ZLIB] |
 | [SDL_gfx](https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/) | Primitive drawing routines (polygons, arcs, anti-aliased lines) and framerate lockers | [```ZLIB```][ZLIB] |
