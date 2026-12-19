@@ -24,10 +24,11 @@
 | ---- | ----------- | ------- |
 | [SDL_image](https://github.com/libsdl-org/SDL_image) | Official library to load popular image formats (PNG, JPG, WebP, TIFF, GIF) | [```ZLIB```][ZLIB] |
 | [SDL_mixer](https://github.com/libsdl-org/SDL_mixer) | Multi-channel audio mixer supporting WAV, MP3, OGG, FLAC, and MIDI | [```ZLIB```][ZLIB] |
+| [SDL Mixer X](https://github.com/WohlSoft/SDL-Mixer-X) | Extended fork of SDL_mixer with support for many more music formats, including tracker modules and MIDI variants | [```ZLIB```][ZLIB] |
 | [SDL_ttf](https://github.com/libsdl-org/SDL_ttf) | TrueType font rendering wrapper built on FreeType2 | [```ZLIB```][ZLIB] |
 | [SDL_net](https://github.com/libsdl-org/SDL_net) | Cross-platform network socket abstraction for TCP and UDP | [```ZLIB```][ZLIB] |
 | [SDL_gfx](https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/) | Primitive drawing routines (polygons, arcs, anti-aliased lines) and framerate lockers | [```ZLIB```][ZLIB] |
-| [SDL_rtf](https://github.com/libsdl-org/SDL_rtf/) | Rich Text Format (RTF) rendering engine for SDL | [```ZLIB```][ZLIB] |
+|[SDL_rtf](https://github.com/libsdl-org/SDL_rtf/) | Rich Text Format (RTF) rendering engine for SDL | [```ZLIB```][ZLIB] |
 | [SDL_sound](https://github.com/icculus/SDL_sound) | Abstracted audio decoding library for multi-format sound decoding | [```MIT```][MIT] |
 | [SDL_shadercross](https://github.com/libsdl-org/SDL_shadercross) | Official SDL3 tool for translating SPIR-V shaders into HLSL, MSL, and GLSL | [```ZLIB```][ZLIB] |
 | [sdl2-compat](https://github.com/libsdl-org/sdl2-compat) | Modern header/binary compatibility layer that lets SDL2 apps run atop SDL3 | [```ZLIB```][ZLIB] |
@@ -212,3 +213,4 @@ This is released under the [**```Creative Commons Attribution 4.0 International`
 [ZLIB]: https://opensource.org/licenses/Zlib
 [PD]: https://wiki.creativecommons.org/wiki/public_domain
 [MS-PL]: https://opensource.org/licenses/MS-PL
+| [SDL Mixer X](https://github.com/WohlSoft/SDL-Mixer-X) | Extended fork of SDL_mixer with support for many more music formats, including tracker modules and MIDI variants 
