@@ -213,4 +213,3 @@ This is released under the [**```Creative Commons Attribution 4.0 International`
 [ZLIB]: https://opensource.org/licenses/Zlib
 [PD]: https://wiki.creativecommons.org/wiki/public_domain
 [MS-PL]: https://opensource.org/licenses/MS-PL
-| [SDL Mixer X](https://github.com/WohlSoft/SDL-Mixer-X) | Extended fork of SDL_mixer with support for many more music formats, including tracker modules and MIDI variants 
