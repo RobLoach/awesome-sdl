@@ -173,6 +173,7 @@
 | [Lagrange](https://github.com/nicholaspsmith/lagrange) | GUI client for the Gemini protocol written in C and built with SDL2 | [```BSD-2```][BSD-2] |
 | [video-compare](https://github.com/pixop/video-compare) | Split-screen video comparison utility utilizing SDL2 and C++ | [```GPL2```][GPL2] |
 | [vp (Viewer Picture)](https://github.com/nicholaspsmith/vp) | Lightweight image viewer/slideshow app written in C using SDL2 | [```MIT```][MIT] |
+| [SDL_kitchensink](https://github.com/katajakasa/SDL_kitchensink) | FFmpeg and SDL3 based library for audio and video playback, written in C99 | [```MIT```][MIT] |
 
 ## System Shims, Portability, & Helper Libraries
 
