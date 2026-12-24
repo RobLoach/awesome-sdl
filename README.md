@@ -88,6 +88,7 @@
 | [Pascal SDL 2](https://github.com/ev1313/Pascal-SDL-2-Headers) | Pascal bindings for SDL2 | [```ZLIB```][ZLIB] |
 | [SDL2 for Pascal](https://github.com/PascalGameDevelopment/SDL2-for-Pascal) | Pascal bindings for SDL2 | [```ZLIB```][ZLIB] |
 | [libSDL2pp](https://github.com/libSDL2pp/libSDL2pp) | C++ bindings/wrapper for SDL2 and satellite libraries | [```ZLIB```][ZLIB] |
+| [SimpleDirectMediaLayer.jl](https://github.com/JuliaMultimedia/SimpleDirectMediaLayer.jl) | Julia bindings for SDL2 | [```MIT```][MIT] |
 
 ## 2D & 3D Game Engines
 
