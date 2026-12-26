@@ -55,6 +55,7 @@
 | [Zep](https://github.com/Rezonality/zep) | Embeddable text editor component with Vim keybindings and native SDL support | [```MIT```][MIT] |
 | [cimgui-sdl2](https://github.com/nickyc975/cimgui-sdl2) | Auto-generated C bindings for Dear ImGui using the SDL2 backend | [```MIT```][MIT] |
 | [Nuklear_SDL](https://github.com/nickvdw/Nuklear_SDL) | Single-header adapter connecting Nuklear UI directly to the SDL2 rendering pipeline | [```MIT```][MIT] |
+| [nim_duilib](https://github.com/rhett-lee/nim_duilib) | Cross-platform C++20 desktop UI framework with XML layouts, Skia rendering and 50+ controls, using SDL3 on Linux and macOS | [```MIT```][MIT] |
 
 ## Language Bindings & Wrappers
 
